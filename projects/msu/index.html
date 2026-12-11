@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MSU Anthropology Communications | Brandon Bautista</title>
+  <link rel="icon" type="image/png" href="../../favicon.png" />
+  <meta name="description" content="Stories, visual communication, and digital work for MSU Anthropology during Brandon Bautista’s first six months." />
+  <meta property="og:title" content="MSU Anthropology Communications | Brandon Bautista" />
+  <meta property="og:description" content="Stories, newsletters, social, web, and accessibility work for MSU Anthropology during Brandon Bautista’s first six months." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://brandonbautista.com/projects/msu/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="MSU Anthropology Communications | Brandon Bautista" />
+  <meta name="twitter:description" content="Communications work for MSU Anthropology, from a monthly newsletter to editorial and web stewardship." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../styles.css">
+
+  <style>
+body.msu-page{
+  --ink:#272B29;--ink-soft:#454b47;--evergreen:#3F6255;--evergreen-dark:#2f4c41;
+  --sage:#DFE8DE;--apricot:#D78B62;--apricot-dark:#884323;--cream:#F5F2EA;
+  --paper:#fffdfa;--line:#e3ded4;--muted:#555c57;--radius:8px;--radius-sm:8px;--max-w:1240px;
+  background:var(--cream);color:var(--ink)
+}
+.msu-page nav{position:sticky;top:0;z-index:100;background:rgba(245,242,234,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:0 max(24px,calc((100vw - 1240px)/2));min-height:72px}
+.msu-page .nav-logo{font-family:'Playfair Display',serif;font-size:1.2rem;color:var(--ink)}
+.msu-page .nav-links a{color:var(--muted);font-weight:500}
+.msu-page .nav-links a:hover{color:var(--evergreen)}
+.msu-page .nav-cta{background:var(--evergreen)!important;color:#fff!important;border-radius:8px;padding:10px 17px!important}
+.msu-page .nav-cta:hover{background:var(--evergreen-dark)!important}
+.msu-page :focus-visible{outline:3px solid var(--apricot);outline-offset:3px}
+.msu-page .msu-hero{position:relative;overflow:hidden;background:linear-gradient(115deg,var(--cream) 0 64%,var(--sage) 64% 100%);color:var(--ink);padding:clamp(72px,9vw,112px) 32px clamp(76px,9vw,112px)}
+.msu-page .msu-hero-inner{max-width:1000px;margin:0 auto}
+.msu-page .msu-hero .section-label{color:var(--evergreen);margin:0 0 18px}
+.msu-page .msu-hero h1{font:700 clamp(3rem,6.8vw,5.6rem)/1.03 'Playfair Display',serif;letter-spacing:-.035em;max-width:900px;color:var(--ink);margin:.5rem 0 1.25rem}
+.msu-page .msu-hero h1 em{font-style:italic;color:var(--evergreen)}
+.msu-page .msu-hero p:not(.section-label){max-width:690px;font-size:1.08rem;line-height:1.8;color:var(--ink-soft)}
+.msu-page .msu-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.msu-page .msu-tags span{background:var(--paper);border:1px solid rgba(63,98,85,.22);border-radius:8px;padding:7px 11px;color:var(--evergreen-dark);font-size:.75rem;font-weight:700}
+.msu-page .case-body{max-width:1040px;margin:0 auto;padding:0 32px}
+.msu-page .glance{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--evergreen-dark);border:1px solid var(--evergreen-dark);border-radius:8px;margin:0 0 20px;overflow:hidden;transform:translateY(-24px);box-shadow:0 12px 28px rgba(39,43,41,.1)}
+.msu-page .glance-item{background:var(--evergreen);padding:22px 20px;text-align:center}
+.msu-page .glance-value{font:700 clamp(1.45rem,2.5vw,2rem)/1.1 'Playfair Display',serif;color:#f0b28d}
+.msu-page .glance-label{font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;color:rgba(255,255,255,.85);margin-top:7px;font-weight:600}
+.msu-page .prose-section{padding:44px 0;border-top:1px solid var(--line)}
+.msu-page .prose-section .section-label{font-size:.69rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--apricot-dark);margin:0 0 10px}
+.msu-page .prose-section .section-title{font:700 clamp(1.75rem,3.3vw,2.45rem)/1.2 'Playfair Display',serif;color:var(--ink);letter-spacing:-.02em;margin:0 0 18px;max-width:800px}
+.msu-page .prose-section p{color:var(--muted);font-size:.98rem;line-height:1.85;max-width:790px;margin:0 0 15px}
+.msu-page .prose-section p:last-child{margin-bottom:0}
+.msu-page .sample-link{display:flex;flex-direction:column;gap:4px;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--apricot);border-radius:8px;padding:18px 20px;color:var(--ink);text-decoration:none;margin-top:20px;max-width:640px}
+.msu-page .sample-link span{font-size:.76rem;color:var(--muted)}
+.msu-page .sample-link strong{font:700 1.12rem/1.35 'Playfair Display',serif;color:var(--evergreen-dark)}
+.msu-page .sample-link:hover{border-color:var(--evergreen)}
+.msu-page .story-links{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px}
+.msu-page .story-links li{min-width:0}
+.msu-page .story-links a{display:flex;flex-direction:column;height:100%;gap:8px;padding:17px 18px;background:var(--paper);border:1px solid var(--line);border-radius:8px;color:var(--ink);text-decoration:none;transition:border-color .2s,transform .2s}
+.msu-page .story-links a:hover{border-color:var(--evergreen);transform:translateY(-2px)}
+.msu-page .story-links time{color:var(--evergreen);font-size:.73rem;font-weight:700}
+.msu-page .story-links span{font:700 1.02rem/1.4 'Playfair Display',serif}
+.msu-page .social-art-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+.msu-page .social-art-card{min-width:0;margin:0;overflow:hidden;background:var(--paper);border:1px solid var(--line);border-radius:8px}
+.msu-page .social-art-card iframe{display:block;width:100%;height:520px;border:0;background:var(--paper)}
+.msu-page .social-art-card figcaption{padding:13px 15px 15px}
+.msu-page .social-art-card figcaption a{color:var(--evergreen-dark);font-weight:700;line-height:1.45;text-decoration-thickness:1px;text-underline-offset:.18em}
+.msu-page .social-art-card figcaption a:hover{color:var(--apricot-dark)}
+@media(min-width:701px){.msu-page .social-art-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc((100% - 14px)/2)}}
+.msu-page .project-nav{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0 28px}
+.msu-page .project-nav a{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:18px;text-decoration:none;color:var(--ink);display:block;transition:border-color .2s,transform .2s}
+.msu-page .project-nav a:hover{border-color:var(--evergreen);transform:translateY(-2px)}
+.msu-page .project-nav .nav-label{display:block;font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:var(--apricot-dark);font-weight:700;margin-bottom:6px}
+.msu-page .project-nav .nav-title{font:700 1.15rem/1.35 'Playfair Display',serif}
+.msu-page .cta-strip{border-top:1px solid var(--line);padding:30px 0 48px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
+.msu-page .cta-strip-left{font:700 1.1rem/1.4 'Playfair Display',serif;color:var(--ink-soft)}
+.msu-page .btn-set{display:flex;gap:10px;flex-wrap:wrap}
+.msu-page .btn{display:inline-block;padding:11px 18px;font-size:.83rem;font-weight:700;border-radius:8px;text-decoration:none;transition:background .2s,color .2s,border-color .2s}
+.msu-page .btn-primary{background:var(--evergreen);color:#fff}
+.msu-page .btn-primary:hover{background:var(--evergreen-dark)}
+.msu-page .btn-ghost{border:1px solid #aeb9b0;color:var(--ink);background:transparent}
+.msu-page .btn-ghost:hover{border-color:var(--evergreen);color:var(--evergreen)}
+.msu-page footer{background:var(--ink);padding:21px 32px;display:flex;justify-content:space-between;align-items:center;color:rgba(245,242,234,.72)}
+.msu-page footer a{color:#f0b28d;text-decoration:none}.msu-page footer a:hover{text-decoration:underline}
+@media(max-width:800px){
+ .msu-page .msu-hero{background:linear-gradient(160deg,var(--cream) 0 58%,var(--sage) 58% 100%)}
+ .msu-page .case-body{padding:0 24px}
+}
+@media(max-width:620px){
+ .msu-page nav{padding:0 18px;min-height:64px}.msu-page .nav-links{gap:10px}.msu-page .nav-links a{font-size:.73rem}.msu-page .nav-links li:nth-child(2){display:none}
+ .msu-page .msu-hero{padding:58px 20px 62px;background:linear-gradient(160deg,var(--cream) 0 65%,var(--sage) 65% 100%)}
+ .msu-page .msu-hero h1{font-size:clamp(2.7rem,12vw,4.2rem)}
+ .msu-page .msu-hero p:not(.section-label){font-size:1rem}
+ .msu-page .case-body{padding:0 20px}
+ .msu-page .glance{grid-template-columns:1fr;margin-bottom:4px;transform:translateY(-18px)}
+ .msu-page .glance-item{padding:15px}.msu-page .glance-label{margin-top:4px}
+ .msu-page .prose-section{padding:34px 0}
+ .msu-page .prose-section .section-title{font-size:1.8rem}
+ .msu-page .story-links,.msu-page .social-art-gallery,.msu-page .project-nav{grid-template-columns:1fr}
+ .msu-page .social-art-card:last-child:nth-child(odd){grid-column:auto;width:auto}
+ .msu-page .social-art-card iframe{height:520px}
+ .msu-page .cta-strip{padding-bottom:36px}
+ .msu-page footer{padding:18px 20px}
+}
+@media(prefers-reduced-motion:reduce){.msu-page *, .msu-page *::before,.msu-page *::after{transition:none!important;animation:none!important}}
+
+/* Progress-report page modules */
+.msu-page .work-sample-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+.msu-page .work-sample,.msu-page .site-change,.msu-page .scope-item{min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:21px}
+.msu-page .work-sample-kicker{font-size:.68rem!important;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--apricot-dark)!important;margin:0 0 8px!important}
+.msu-page .work-sample h3,.msu-page .site-change h3,.msu-page .scope-item h3{font:700 1.2rem/1.3 'Playfair Display',serif;color:var(--ink);margin:0 0 10px}
+.msu-page .work-sample p,.msu-page .site-change p,.msu-page .scope-item p{font-size:.88rem;line-height:1.7;margin:0 0 13px}
+.msu-page .work-sample .sample-link{max-width:none;width:100%;margin-top:16px;padding:14px 15px}
+.msu-page .evidence-note{font-size:.8rem!important;color:#626962!important;border-left:3px solid var(--apricot);padding:2px 0 2px 13px;margin:16px 0 0!important}
+.msu-page .social-growth-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0}
+.msu-page .account-metric{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:15px 16px}
+.msu-page .account-name{font-size:.75rem!important;font-weight:700;color:var(--muted)!important;margin:0 0 4px!important}
+.msu-page .account-change{font:700 1.45rem/1.1 'Playfair Display',serif!important;color:var(--evergreen)!important;margin:0 0 5px!important}
+.msu-page .account-count{font-size:.76rem!important;color:var(--muted)!important;margin:0!important}
+.msu-page .site-change-grid,.msu-page .scope-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.msu-page .site-change--wide{grid-column:1/-1;background:var(--sage);border-color:rgba(63,98,85,.18)}
+.msu-page .scope-item{padding:18px}
+.msu-page .scope-item h3{font-size:1.05rem}
+.msu-page .social-art-gallery{grid-template-columns:minmax(0,1fr);max-width:480px}
+.msu-page .social-art-card{border-radius:8px}
+.msu-page .social-art-card iframe{height:520px}
+@media(max-width:720px){
+ .msu-page .work-sample-grid,.msu-page .site-change-grid,.msu-page .scope-grid{grid-template-columns:1fr}
+ .msu-page .site-change--wide{grid-column:auto}
+ .msu-page .social-growth-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .msu-page .work-sample,.msu-page .site-change,.msu-page .scope-item{padding:17px}
+}
+@media(max-width:420px){.msu-page .social-growth-grid{grid-template-columns:1fr}}
+
+/* Narrative and visual showcase */
+.msu-page .visual-section{background:var(--evergreen-dark);border:0;border-radius:8px;margin:-24px -32px 0;padding:34px 32px 32px;color:#fff;position:relative;z-index:1}
+.msu-page .visual-section .section-label{color:#f0b28d}
+.msu-page .visual-section .section-title{color:#fff}
+.msu-page .visual-section>p:not(.section-label){color:rgba(255,255,255,.84);max-width:760px}
+.msu-page .visual-feature-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(260px,.9fr);gap:24px;align-items:center;margin-top:22px}
+.msu-page .visual-section .social-art-gallery{display:block;max-width:none;margin:0}
+.msu-page .visual-section .social-art-card{background:var(--paper);border:0;border-radius:8px}
+.msu-page .visual-section .social-art-card iframe{height:550px}
+.msu-page .visual-section .social-art-card figcaption{padding:13px 16px}
+.msu-page .visual-section .social-art-card figcaption a{color:var(--evergreen-dark)}
+.msu-page .visual-copy{padding:26px 24px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:8px}
+.msu-page .visual-copy .work-sample-kicker{color:#f0b28d!important}
+.msu-page .visual-copy h3{font:700 clamp(1.6rem,3vw,2.4rem)/1.15 'Playfair Display',serif;color:#fff;margin:0 0 14px}
+.msu-page .visual-copy p:not(.work-sample-kicker){font-size:.9rem;color:rgba(255,255,255,.84);line-height:1.7;margin:0 0 14px}
+.msu-page .visual-copy .visual-note{color:#f0b28d!important;font-size:.8rem!important;border-top:1px solid rgba(255,255,255,.25);padding-top:12px;margin:16px 0 0!important}
+.msu-page .process-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:22px}
+.msu-page .process-step{min-width:0;background:var(--sage);border-radius:8px;padding:17px}
+.msu-page .process-step>span{font:700 .75rem/1 'DM Sans',sans-serif;color:var(--apricot-dark);letter-spacing:.12em}
+.msu-page .process-step h3{font:700 1.02rem/1.3 'Playfair Display',serif;color:var(--ink);margin:10px 0 7px}
+.msu-page .process-step p{font-size:.78rem;line-height:1.55;color:var(--muted);margin:0}
+.msu-page .work-sample-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+.msu-page .work-sample,.msu-page .scope-item{min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:21px}
+.msu-page .work-sample-kicker{font-size:.68rem!important;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--apricot-dark)!important;margin:0 0 8px!important}
+.msu-page .work-sample h3,.msu-page .scope-item h3,.msu-page .web-progress h3{font:700 1.16rem/1.3 'Playfair Display',serif;color:var(--ink);margin:0 0 10px}
+.msu-page .work-sample p,.msu-page .scope-item p,.msu-page .web-progress p{font-size:.88rem;line-height:1.7;margin:0 0 13px}
+.msu-page .work-sample .sample-link{max-width:none;width:100%;margin-top:16px;padding:14px 15px}
+.msu-page .evidence-note{font-size:.8rem!important;color:#626962!important;border-left:3px solid var(--apricot);padding:2px 0 2px 13px;margin:16px 0 0!important}
+.msu-page .web-progress{display:grid;grid-template-columns:1.3fr .7fr;gap:12px;margin-top:20px}
+.msu-page .web-progress-main,.msu-page .web-progress-note{background:var(--sage);border:1px solid rgba(63,98,85,.16);border-radius:8px;padding:20px}
+.msu-page .web-progress-note{background:var(--paper);border-color:var(--line)}
+.msu-page .scope-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}
+.msu-page .scope-item{padding:18px}
+.msu-page .scope-item h3{font-size:1.05rem}
+.msu-page .scope-item--wide{grid-column:1/-1;background:var(--sage);border-color:rgba(63,98,85,.18)}
+@media(max-width:800px){
+ .msu-page .visual-section{margin-left:-24px;margin-right:-24px;padding:30px 24px}
+ .msu-page .visual-feature-grid{grid-template-columns:1fr}
+ .msu-page .visual-section .social-art-gallery{max-width:540px}
+ .msu-page .process-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .msu-page .web-progress{grid-template-columns:1fr}
+}
+@media(max-width:620px){
+ .msu-page .visual-section{margin-left:-20px;margin-right:-20px;padding:26px 20px}
+ .msu-page .visual-section .social-art-card iframe{height:520px}
+ .msu-page .process-grid,.msu-page .work-sample-grid,.msu-page .scope-grid{grid-template-columns:1fr}
+ .msu-page .scope-item--wide{grid-column:auto}
+ .msu-page .work-sample,.msu-page .scope-item,.msu-page .web-progress-main,.msu-page .web-progress-note{padding:17px}
+}
+
+/* Five-post social gallery */
+/* Unboxed visual gallery */
+.msu-page .visual-feature-grid{display:block}
+.msu-page .visual-section .social-art-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:none;margin:22px 0 0}
+.msu-page .visual-section .social-art-card iframe{height:520px}
+@media(min-width:701px){.msu-page .visual-section .social-art-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc((100% - 14px)/2)}}
+@media(max-width:800px){.msu-page .visual-section .social-art-gallery{max-width:none}}
+@media(max-width:620px){.msu-page .visual-section .social-art-gallery{grid-template-columns:1fr}.msu-page .visual-section .social-art-card:last-child:nth-child(odd){grid-column:auto;width:100%;justify-self:stretch}}
+
+/* Social audience growth snapshot */
+.msu-page .growth-goal{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin:18px 0 12px!important;font-size:.84rem!important;color:var(--ink-soft)}
+.msu-page .growth-goal strong{font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:var(--apricot-dark)}
+.msu-page .growth-table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--paper)}
+.msu-page .growth-table{width:100%;border-collapse:collapse;font-size:.88rem;text-align:left}
+.msu-page .growth-table th,.msu-page .growth-table td{padding:11px 14px;border-bottom:1px solid var(--line)}
+.msu-page .growth-table thead th{background:var(--ink);color:var(--cream);font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+.msu-page .growth-table tbody tr:last-child th,.msu-page .growth-table tbody tr:last-child td{border-bottom:0}
+.msu-page .growth-table tbody tr.growth-ahead{background:var(--sage)}
+.msu-page .growth-table tbody th{font-weight:700;color:var(--ink)}
+.msu-page .growth-rate{font-weight:700;color:var(--evergreen-dark)}
+.msu-page .goal-status{display:inline-block;margin-left:8px;padding:3px 7px;border-radius:8px;background:rgba(63,98,85,.13);color:var(--evergreen-dark);font-size:.63rem;line-height:1.3;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap}
+.msu-page .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:620px){.msu-page .growth-table{min-width:500px}.msu-page .growth-table th,.msu-page .growth-table td{padding:10px 11px}.msu-page .goal-status{margin-left:5px}}
+
+
+/* Featured story sample */
+.msu-page .work-sample--featured{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(190px,.36fr);gap:26px;align-items:center;background:var(--sage);border-color:rgba(63,98,85,.22)}
+.msu-page .work-sample--featured .featured-story-copy{min-width:0}
+.msu-page .work-sample--featured h3{font-size:clamp(1.45rem,2.4vw,1.9rem);max-width:690px}
+.msu-page .work-sample--featured .sample-link{max-width:460px}
+.msu-page .featured-story-impact{height:100%;min-height:132px;border-left:1px solid rgba(63,98,85,.28);padding:10px 0 10px 24px;display:flex;flex-direction:column;justify-content:center}
+.msu-page .featured-story-impact strong{font:700 clamp(2rem,3.4vw,2.8rem)/1 'Playfair Display',serif;color:var(--evergreen-dark);letter-spacing:-.03em}
+.msu-page .featured-story-impact span{display:block;margin-top:9px;font-size:.78rem;line-height:1.55;color:var(--ink-soft);max-width:190px}
+@media(max-width:620px){.msu-page .work-sample--featured{grid-column:auto;grid-template-columns:1fr;gap:17px}.msu-page .featured-story-impact{min-height:0;border-left:0;border-top:1px solid rgba(63,98,85,.28);padding:16px 0 0}.msu-page .featured-story-impact span{max-width:none}}
+
+</style>
+</head>
+<body class="project-page msu-page">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- NAV -->
+<nav aria-label="Main navigation">
+  <a href="/" class="nav-logo">Brandon Bautista</a>
+  <ul class="nav-links">
+    <li><a href="/#work">Work</a></li>
+    <li><a href="/#skills">Skills</a></li>
+    <li><a href="/#reviews">Reviews</a></li>
+    <li><a href="/#contact" class="nav-cta">Get in touch</a></li>
+  </ul>
+</nav>
+
+
+
+<main id="main">
+  <header class="msu-hero">
+    <div class="msu-hero-inner">
+      <p class="section-label">Current role · Michigan State University</p>
+      <h1>Communications at <em>MSU Anthropology</em></h1>
+      <p>My first six months have been about giving the department’s communications more shape: a documented path from story idea to publication, a monthly newsletter built around Field Voices, and a bold, pared-down visual approach for social and course promotion. I do the writing and design directly, alongside faculty and students who bring the subject expertise.</p>
+      <div class="msu-tags"><span>Editorial process</span><span>Visual storytelling</span><span>Web</span><span>Events</span></div>
+    </div>
+  </header>
+
+  <div class="case-body">
+    <section class="prose-section visual-section">
+      <p class="section-label">Visual approach</p>
+      <h2 class="section-title">A clear idea, made visible</h2>
+      <p>For social and course promotion, I developed a bold, minimal style built around scale, contrast, and direct language. Colleagues in the college began using similar typography in their own course promotions.</p>
+      <div class="visual-feature-grid">
+        <div class="social-art-gallery">
+        <figure class="social-art-card">
+          <iframe src="https://www.instagram.com/p/Dd1kKNMF4q1/embed/" title="MSU Anthropology graphic asking whether bias in skeletal collections skews forensic science" loading="lazy"></iframe>
+          <figcaption><a href="https://www.instagram.com/msuanthropology/p/Dd1kKNMF4q1/" target="_blank" rel="noopener noreferrer">Does bias in skeletal collections skew forensic science? ↗</a></figcaption>
+        </figure>
+        <figure class="social-art-card">
+          <iframe src="https://www.instagram.com/p/DdJyqN2j8Ie/embed/" title="MSU Anthropology graphic about understanding technology and people" loading="lazy"></iframe>
+          <figcaption><a href="https://www.instagram.com/msuanthropology/p/DdJyqN2j8Ie/" target="_blank" rel="noopener noreferrer">Understanding technology and people ↗</a></figcaption>
+        </figure>
+        <figure class="social-art-card">
+          <iframe src="https://www.instagram.com/p/DcwLfu2lCoA/embed/" title="MSU Anthropology faculty responses to the question Why anthropology" loading="lazy"></iframe>
+          <figcaption><a href="https://www.instagram.com/msuanthropology/p/DcwLfu2lCoA/" target="_blank" rel="noopener noreferrer">Why anthropology? ↗</a></figcaption>
+        </figure>
+        <figure class="social-art-card">
+          <iframe src="https://www.instagram.com/p/DeewGmzF8lk/embed/" title="MSU Anthropology open house promotional graphic" loading="lazy"></iframe>
+          <figcaption><a href="https://www.instagram.com/msuanthropology/p/DeewGmzF8lk/" target="_blank" rel="noopener noreferrer">Department open houses ↗</a></figcaption>
+        </figure>
+        <figure class="social-art-card">
+          <iframe src="https://www.instagram.com/p/Dej4urpl67C/embed/" title="MSU Anthropology graphic promoting a Tribal panel on repatriation and a documentary screening" loading="lazy"></iframe>
+          <figcaption><a href="https://www.instagram.com/msuanthropology/p/Dej4urpl67C/" target="_blank" rel="noopener noreferrer">Bring Them Home event graphic ↗</a></figcaption>
+        </figure>
+      </div>
+      </div>
+    </section>
+
+    <section class="prose-section">
+      <p class="section-label">The process behind the work</p>
+      <h2 class="section-title">From story idea to publication</h2>
+      <p>There wasn’t a shared, documented route for moving a story from idea to publication. I put one in place, connecting intake, interviews, fact-checking, approvals, and distribution. It gives sources and faculty a clear role in review while I coordinate the work, shape the editorial framing, and prepare each piece for its audience.</p>
+      <div class="process-grid" aria-label="Editorial process">
+        <div class="process-step"><span>01</span><h3>Find the story</h3><p>Listen for leads and decide who the story is for.</p></div>
+        <div class="process-step"><span>02</span><h3>Report it</h3><p>Interview sources and build the story around their expertise.</p></div>
+        <div class="process-step"><span>03</span><h3>Review together</h3><p>Fact-check details with faculty and coordinate approvals.</p></div>
+        <div class="process-step"><span>04</span><h3>Publish and adapt</h3><p>Prepare the story for the website, newsletter, and social channels.</p></div>
+      </div>
+    </section>
+
+    <section class="prose-section">
+      <p class="section-label">Stories and newsletter</p>
+      <h2 class="section-title">A steady rhythm, with room for the people behind the research</h2>
+      <p>I published 12 stories in my first six months, including three each in September, October, and November. One food-systems story drew 385 likes and 56 shares on Instagram in its first week. Sources and faculty bring the expertise; I shape the department story and coordinate its publication.</p>
+      <div class="work-sample-grid">
+        <article class="work-sample work-sample--featured">
+          <div class="featured-story-copy">
+            <p class="work-sample-kicker">Story sample · November 2026</p>
+            <h3>Honoring Dr. Lynne Goldstein (1950–2026)</h3>
+            <p>An article honoring Dr. Goldstein and her enduring impact on MSU Anthropology.</p>
+            <a class="sample-link" href="https://anthropology.msu.edu/2026/11/18/honoring-dr-lynne-goldstein-1950-2026/" target="_blank" rel="noopener noreferrer"><span>Published by MSU Anthropology</span><strong>Read the article</strong><span>Opens in a new tab ↗</span></a>
+          </div>
+          <div class="featured-story-impact" aria-label="More than 18,000 views on the Facebook post linking to this article">
+            <strong>18,000+</strong>
+            <span>views on the Facebook post linking to this article</span>
+          </div>
+        </article>
+        <article class="work-sample">
+          <p class="work-sample-kicker">Story sample · October 2026</p>
+          <h3>Anishinaabe mothers and grandmothers show how food systems support family well-being</h3>
+          <p>A department story about a collaborative research partnership and the role of food in family well-being.</p>
+          <a class="sample-link" href="https://anthropology.msu.edu/2026/10/26/anishinaabe-mothers-and-grandmothers-show-how-food-systems-support-family-well-being/" target="_blank" rel="noopener noreferrer"><span>Published by MSU Anthropology</span><strong>Read the story</strong><span>Opens in a new tab ↗</span></a>
+        </article>
+        <article class="work-sample">
+          <p class="work-sample-kicker">Newsletter · Relaunched October 2026</p>
+          <h3>Field Voices became the lead feature in a monthly department newsletter</h3>
+          <p>I proposed expanding the existing student spotlight into a monthly newsletter with department stories, courses, and events. I set the issue structure and production workflow, directed and reviewed the custom HTML template, and manage publication in Campaign Monitor.</p>
+          <p class="evidence-note">The October and November issues each exceeded 44% opens, against a 28.5% education newsletter benchmark.</p>
+          <a class="sample-link" href="https://createsend.com/t/y-34694951E929F2B72540EF23F30FEDED" target="_blank" rel="noopener noreferrer"><span>Public work sample</span><strong>Read the first newsletter issue</strong><span>Opens in a new tab ↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="prose-section audience-growth">
+      <p class="section-label">Social media · June 22–December 1, 2026</p>
+      <h2 class="section-title">Growing the department’s established audiences</h2>
+      <p>In six months, LinkedIn, Facebook, and Instagram each surpassed their annual follower-growth goal. The snapshot below shows the full picture across six established channels.</p>
+      <p class="growth-goal"><strong>Annual goal</strong><span>10–15% follower growth on established accounts; a higher target for LinkedIn.</span></p>
+      <div class="growth-table-wrap">
+        <table class="growth-table">
+          <caption class="sr-only">Social media follower counts from June 22 to December 1, 2026</caption>
+          <thead><tr><th scope="col">Account</th><th scope="col">June 22</th><th scope="col">December 1</th><th scope="col">Change</th></tr></thead>
+          <tbody>
+            <tr class="growth-ahead"><th scope="row">LinkedIn <span class="goal-status">Goal surpassed</span></th><td>158</td><td>249</td><td class="growth-rate">+58%</td></tr>
+            <tr class="growth-ahead"><th scope="row">Facebook <span class="goal-status">Goal surpassed</span></th><td>1,784</td><td>2,111</td><td class="growth-rate">+18%</td></tr>
+            <tr class="growth-ahead"><th scope="row">Instagram <span class="goal-status">Goal surpassed</span></th><td>1,026</td><td>1,176</td><td class="growth-rate">+15%</td></tr>
+            <tr><th scope="row">Threads</th><td>97</td><td>103</td><td>+6%</td></tr>
+            <tr><th scope="row">Bluesky</th><td>955</td><td>989</td><td>+4%</td></tr>
+            <tr><th scope="row">X</th><td>2,995</td><td>2,979</td><td>−1%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="evidence-note">This snapshot covers six established channels. I also created YouTube and TikTok for livestreams, longer-form video, and student outreach; both are still in an early stage.</p>
+    </section>
+
+    <section class="prose-section">
+      <p class="section-label">Website and access</p>
+      <h2 class="section-title">Making the department’s work easier to find</h2>
+      <p>I improved the article template for phone screens and rebuilt search results and the news feed to show a headline, thumbnail, and short excerpt. I also built or refreshed pages for Field Voices, the newsletter, graduate students, Archaeology Now, and the department’s social accounts.</p>
+      <div class="web-progress">
+        <div class="web-progress-main">
+          <p class="work-sample-kicker">In progress</p>
+          <h3>Organizing the site around its audiences and subfields</h3>
+          <p>The Faculty Advisory Committee endorsed the proposed structure. The biological anthropology prototype is now the model for the other subfield pages; the structure itself is not live yet.</p>
+        </div>
+        <div class="web-progress-note">
+          <p class="work-sample-kicker">Also underway</p>
+          <h3>Accessibility improvements</h3>
+          <p>I identified shared-template fixes and am coordinating work toward MSU’s April 2027 WCAG 2.2 AA deadline.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="prose-section">
+      <p class="section-label">The wider role</p>
+      <h2 class="section-title">Communications across the department</h2>
+      <p>The work also includes promoting events, supporting courses, shaping department messaging, and helping the physical spaces communicate a consistent identity.</p>
+      <div class="scope-grid">
+        <article class="scope-item"><h3>Events</h3><p>Promotion and video production for Archaeology Now, fall open houses, and the Apparitions in Archaeology tour.</p></article>
+        <article class="scope-item"><h3>Courses and messaging</h3><p>A shared flyer and social design for spring courses, plus five department pride points and a description for the college, written with faculty input.</p></article>
+        <article class="scope-item scope-item--wide"><h3>Physical spaces</h3><p>Baker Hall nameplates are in place. Lab signs for Giltner and McDonel and a redesign of the department entrance are still underway.</p></article>
+      </div>
+    </section>
+
+    <nav class="project-nav" aria-label="More projects">
+      <a href="../creative/" class="nav-prev"><span class="nav-label">Previous project</span><span class="nav-title">Communications Craft</span></a>
+      <a href="../bright/" class="nav-next"><span class="nav-label">Next project</span><span class="nav-title">BRIGHT Podcast</span></a>
+    </nav>
+    <div class="cta-strip">
+      <div class="cta-strip-left">More work and background</div>
+      <div class="btn-set"><a href="/#work" class="btn btn-ghost">All work</a><a href="/#contact" class="btn btn-primary">Get in touch</a></div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2026 Brandon Bautista</p>
+  <a href="/">Back to home</a>
+</footer>
+
+</body>
+</html>
