@@ -85,10 +85,8 @@ nav{position:sticky;top:0;z-index:100;background:rgba(245,242,234,.96);backdrop-
 .testimonials{max-width:var(--max-w);margin:0 auto;padding:clamp(66px,8vw,96px) 32px}
 .testimonial-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .testimonial-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
-.testimonial-text{font-family:'DM Sans',sans-serif;font-size:.97rem;font-weight:400;line-height:1.74;color:var(--muted);margin-bottom:20px}
-.testimonial-text>span{display:block}
-.testimonial-highlight{position:relative;margin:14px 0!important;padding:0 0 0 18px;color:var(--evergreen)!important;font-family:'Playfair Display',serif;font-size:1.13rem;font-weight:600;line-height:1.48}
-.testimonial-highlight::before{content:"“";position:absolute;left:0;top:-.3em;color:var(--apricot);font:700 2.35rem/1 'Playfair Display',serif}
+.testimonial-text{position:relative;isolation:isolate;padding-top:8px;font-family:'DM Sans',sans-serif;font-size:.96rem;font-weight:400;line-height:1.8;color:var(--muted);margin-bottom:22px}
+.testimonial-text::before{content:"“";position:absolute;left:-.08em;top:-.12em;z-index:-1;color:rgba(215,139,98,.2);font:700 4rem/1 'Playfair Display',serif;pointer-events:none}
 .testimonial-person{display:flex;align-items:center;gap:12px}
 .testimonial-avatar{width:44px;height:44px;border-radius:50%;object-fit:cover}
 .testimonial-name{font-weight:700;font-size:.84rem;color:var(--ink)}
@@ -423,9 +421,7 @@ footer{padding:22px 32px;background:var(--ink);color:rgba(245,242,234,.65);font-
 
     <div class="testimonial-card">
       <p class="testimonial-text">
-        <span>In addition to being an incredible supervisor, Brandon is one of the kindest people I&rsquo;ve ever met.</span>
-        <span class="testimonial-highlight">He approaches every situation with empathic listening, creative problem-solving, light-hearted humor, and deep integrity.</span>
-        <span>He has served as a cornerstone of our company&rsquo;s culture with personal, humanizing relationships extending across departments that consistently break down siloed ways of thinking. In addition to this, he is a masterful marketing professional with attention to detail, quality output, and creative flair. I could go on and on, but suffice it to say: Brandon is the real deal, and I&rsquo;m beyond grateful to have had the opportunity to learn from him personally and professionally during my tenure at Michigan Virtual. Thank you, Brandon! 🙏</span>
+        In addition to being an incredible supervisor, Brandon is one of the kindest people I&rsquo;ve ever met. He approaches every situation with empathic listening, creative problem-solving, light-hearted humor, and deep integrity. He has served as a cornerstone of our company&rsquo;s culture with personal, humanizing relationships extending across departments that consistently break down siloed ways of thinking. In addition to this, he is a masterful marketing professional with attention to detail, quality output, and creative flair. I could go on and on, but suffice it to say: Brandon is the real deal, and I&rsquo;m beyond grateful to have had the opportunity to learn from him personally and professionally during my tenure at Michigan Virtual. Thank you, Brandon! 🙏
       </p>
       <div class="testimonial-person">
         <img src="images/nikki.jpeg" alt="Nikki Herta" class="testimonial-avatar">
@@ -438,9 +434,7 @@ footer{padding:22px 32px;background:var(--ink);color:rgba(245,242,234,.65);font-
 
     <div class="testimonial-card">
       <p class="testimonial-text">
-        <span>Brandon is an incredible asset to any organization.</span>
-        <span class="testimonial-highlight">I had the privilege of working alongside him for many years and consistently valued his ability to collaborate across departments, listen thoughtfully before offering solutions, and approach challenges with creativity and purpose.</span>
-        <span>His strong follow-through, clear communication, and genuine leadership set him apart. Although we were not in the same department, Brandon was always someone I appreciated working with because of his friendly demeanor and the care and intention he brought to every project.</span>
+        Brandon is an incredible asset to any organization. I had the privilege of working alongside him for many years and consistently valued his ability to collaborate across departments, listen thoughtfully before offering solutions, and approach challenges with creativity and purpose. His strong follow-through, clear communication, and genuine leadership set him apart. Although we were not in the same department, Brandon was always someone I appreciated working with because of his friendly demeanor and the care and intention he brought to every project.
       </p>
       <div class="testimonial-person">
         <img src="images/melissa.jpeg" alt="Melissa Graeser" class="testimonial-avatar">
