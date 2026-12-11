@@ -226,6 +226,11 @@ body.msu-page{
 .msu-page .story-impact span{font-size:.78rem;line-height:1.5;color:var(--muted)}
 @media(max-width:620px){.msu-page .work-sample--featured{grid-column:auto;grid-template-columns:1fr;gap:17px}.msu-page .featured-story-impact{min-height:0;border-left:0;border-top:1px solid rgba(63,98,85,.28);padding:16px 0 0}.msu-page .featured-story-impact span{max-width:none}}
 
+
+/* Hero metrics override: retain a four-up grid at desktop, separate from the chips. */
+.msu-page .msu-hero-stats{grid-template-columns:repeat(4,minmax(0,1fr));margin:28px 0 0;transform:none}
+@media(max-width:800px){.msu-page .msu-hero-stats{grid-template-columns:repeat(2,minmax(0,1fr));margin:24px 0 0;transform:none}}
+@media(max-width:620px){.msu-page .msu-hero-stats{grid-template-columns:repeat(2,minmax(0,1fr));margin:22px 0 0;transform:none}}
 </style>
 </head>
 <body class="project-page msu-page">
