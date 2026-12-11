@@ -58,10 +58,10 @@ nav{position:sticky;top:0;z-index:100;background:rgba(245,242,234,.96);backdrop-
 .section-title em{font-style:italic;color:var(--evergreen)}
 .case-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px}
 .case-card{grid-column:span 4;display:flex;flex-direction:column;text-decoration:none;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .2s,border-color .2s,box-shadow .2s}
-.case-card:nth-child(-n+2){grid-column:span 6}
+.case-card:first-child{grid-column:span 6}.case-card:nth-child(2),.case-card:nth-child(3){grid-column:span 3}
 .case-card:hover{transform:translateY(-3px);border-color:#b8c5b9;box-shadow:0 12px 28px rgba(39,43,41,.09)}
 .case-img-wrap{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--sage)}
-.case-card:nth-child(-n+2) .case-img-wrap{aspect-ratio:16/8}
+.case-card:first-child .case-img-wrap{aspect-ratio:16/8}
 .case-img-wrap img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s}
 .case-card:hover .case-img-wrap img{transform:scale(1.025)}
 .case-study-label{position:absolute;top:13px;left:13px;background:var(--ink);color:#fff;padding:6px 10px;border-radius:var(--radius);font-size:.63rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
@@ -118,7 +118,7 @@ footer{padding:22px 32px;background:var(--ink);color:rgba(245,242,234,.65);font-
  nav{padding:0 24px}.hero{grid-template-columns:1fr;gap:34px;max-width:720px}.hero-panel{max-width:none}
  .hero-bg{background:linear-gradient(160deg,var(--cream) 0 58%,var(--sage) 58% 100%)}
  .philosophy-callout-inner{grid-template-columns:1fr;gap:24px}
- .case-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.case-card,.case-card:nth-child(-n+2){grid-column:span 1}.case-card:nth-child(-n+2) .case-img-wrap{aspect-ratio:16/10}
+ .case-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.case-card{grid-column:span 1}.case-card:first-child{grid-column:span 2}.case-card:first-child .case-img-wrap{aspect-ratio:16/8}
  .skills-row--three,.skills-row--two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none}
  .testimonial-grid{grid-template-columns:1fr}
 }
@@ -127,8 +127,8 @@ footer{padding:22px 32px;background:var(--ink);color:rgba(245,242,234,.65);font-
  nav{padding:0 18px;min-height:64px}.nav-links{gap:11px}.nav-links a{font-size:.75rem}.nav-links li:nth-child(2){display:none}
  .hero{padding:54px 20px 60px;gap:28px}.hero-name{font-size:clamp(3.2rem,14vw,4.7rem)}.hero-panel{padding:20px}
  .philosophy-callout{padding:54px 20px}
- .case-studies{padding:60px 20px}.case-grid{grid-template-columns:1fr;gap:14px}.case-card,.case-card:nth-child(-n+2){grid-column:span 1}
- .case-card:nth-child(-n+2) .case-img-wrap,.case-img-wrap{aspect-ratio:16/9}
+ .case-studies{padding:60px 20px}.case-grid{grid-template-columns:1fr;gap:14px}.case-card,.case-card:first-child{grid-column:span 1}
+ .case-img-wrap{aspect-ratio:16/9}
  .case-body{padding:17px}
  .skills-section{padding:60px 20px}.skills-row--three,.skills-row--two{grid-template-columns:1fr}
  .testimonials{padding:60px 20px}.testimonial-card{padding:20px}
@@ -219,6 +219,21 @@ footer{padding:22px 32px;background:var(--ink);color:rgba(245,242,234,.65);font-
     <h2 class="section-title">Campaigns that moved people <em>and numbers</em></h2>
   </div>
   <div class="case-grid">
+    <a href="projects/msu/index.html" class="case-card">
+      <div class="case-img-wrap">
+        <img src="https://msu-p-001.sitecorecontenthub.cloud/api/public/content/story-open-graph-83c75697e5dd480ab11f024d1ae73791?v=2bd87e42" alt="Photograph for the MSU Anthropology communications project">
+        <span class="case-study-label">Current Role</span>
+      </div>
+      <div class="case-body">
+        <div class="case-tags">
+          <span class="tag">Higher Ed</span><span class="tag">Editorial</span><span class="tag">Web</span>
+        </div>
+        <h3 class="case-title">Communications at MSU Anthropology</h3>
+        <p class="case-desc">A one-person communications role spanning stories, a monthly newsletter, social media, the website, and events.</p>
+        <span class="case-cta">View current role</span>
+      </div>
+    </a>
+
 
 
     <a href="projects/ai/" class="case-card">
