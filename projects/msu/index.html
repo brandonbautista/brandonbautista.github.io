@@ -181,6 +181,16 @@ body.msu-page{
  .msu-page .scope-item--wide{grid-column:auto}
  .msu-page .work-sample,.msu-page .scope-item,.msu-page .web-progress-main,.msu-page .web-progress-note{padding:17px}
 }
+
+/* Five-post social gallery */
+.msu-page .visual-feature-grid{display:block}
+.msu-page .visual-section .visual-copy{max-width:760px;margin:22px auto 0}
+.msu-page .visual-section .social-art-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:none;margin:24px 0 0}
+.msu-page .visual-section .social-art-card iframe{height:520px}
+@media(min-width:701px){.msu-page .visual-section .social-art-card:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc((100% - 14px)/2)}}
+@media(max-width:800px){.msu-page .visual-section .social-art-gallery{max-width:none}}
+@media(max-width:620px){.msu-page .visual-section .social-art-gallery{grid-template-columns:1fr}.msu-page .visual-section .social-art-card:last-child:nth-child(odd){grid-column:auto;width:100%;justify-self:stretch}}
+
 </style>
 </head>
 <body class="project-page msu-page">
@@ -221,18 +231,34 @@ body.msu-page{
       <h2 class="section-title">A clear idea, made visible</h2>
       <p>For social and course promotion, I developed a bold, minimal style built around scale, contrast, and direct language. Colleagues in the college began using similar typography in their own course promotions.</p>
       <div class="visual-feature-grid">
-        <div class="social-art-gallery">
-          <figure class="social-art-card">
-            <iframe src="https://www.instagram.com/p/DdJyqN2j8Ie/embed/" title="MSU Anthropology graphic about understanding technology and people" loading="lazy"></iframe>
-            <figcaption><a href="https://www.instagram.com/msuanthropology/p/DdJyqN2j8Ie/" target="_blank" rel="noopener noreferrer">Understanding technology and people ↗</a></figcaption>
-          </figure>
-        </div>
         <div class="visual-copy">
-          <p class="work-sample-kicker">A public example · MSU Anthropology Instagram</p>
+          <p class="work-sample-kicker">A set of public examples · MSU Anthropology Instagram</p>
           <h3>Complex subjects can have a clear front door.</h3>
-          <p>This graphic uses a direct statement, oversized type, and a strong color contrast to give a visitor a quick way into the topic. The same visual approach carried into course promotion.</p>
-          <p class="visual-note">The work is designed for the department’s audiences, then adapted to the format and purpose of each channel.</p>
+          <p>Across these posts, scale, contrast, direct language, and image work give department stories and events a strong visual identity. The examples show a pattern across research communication, department identity, and event promotion.</p>
+          <p class="visual-note">Each piece is adapted to its audience and purpose while keeping a recognizable visual voice.</p>
         </div>
+        <div class="social-art-gallery">
+        <figure class="social-art-card">
+          <iframe src="https://www.instagram.com/p/Dd1kKNMF4q1/embed/" title="MSU Anthropology graphic asking whether bias in skeletal collections skews forensic science" loading="lazy"></iframe>
+          <figcaption><a href="https://www.instagram.com/msuanthropology/p/Dd1kKNMF4q1/" target="_blank" rel="noopener noreferrer">Does bias in skeletal collections skew forensic science? ↗</a></figcaption>
+        </figure>
+        <figure class="social-art-card">
+          <iframe src="https://www.instagram.com/p/DdJyqN2j8Ie/embed/" title="MSU Anthropology graphic about understanding technology and people" loading="lazy"></iframe>
+          <figcaption><a href="https://www.instagram.com/msuanthropology/p/DdJyqN2j8Ie/" target="_blank" rel="noopener noreferrer">Understanding technology and people ↗</a></figcaption>
+        </figure>
+        <figure class="social-art-card">
+          <iframe src="https://www.instagram.com/p/DcwLfu2lCoA/embed/" title="MSU Anthropology faculty responses to the question Why anthropology" loading="lazy"></iframe>
+          <figcaption><a href="https://www.instagram.com/msuanthropology/p/DcwLfu2lCoA/" target="_blank" rel="noopener noreferrer">Why anthropology? ↗</a></figcaption>
+        </figure>
+        <figure class="social-art-card">
+          <iframe src="https://www.instagram.com/p/DeewGmzF8lk/embed/" title="MSU Anthropology open house promotional graphic" loading="lazy"></iframe>
+          <figcaption><a href="https://www.instagram.com/msuanthropology/p/DeewGmzF8lk/" target="_blank" rel="noopener noreferrer">Department open houses ↗</a></figcaption>
+        </figure>
+        <figure class="social-art-card">
+          <iframe src="https://www.instagram.com/p/Dej4urpl67C/embed/" title="MSU Anthropology graphic promoting a Tribal panel on repatriation and a documentary screening" loading="lazy"></iframe>
+          <figcaption><a href="https://www.instagram.com/msuanthropology/p/Dej4urpl67C/" target="_blank" rel="noopener noreferrer">Bring Them Home event graphic ↗</a></figcaption>
+        </figure>
+      </div>
       </div>
     </section>
 
