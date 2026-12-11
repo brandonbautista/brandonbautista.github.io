@@ -3,86 +3,227 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Brandon Bautista | Communications, Craft & Leadership</title>
+<title>Brandon Bautista | Marketing Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/png" href="favicon.png">
-  <meta name="description" content="Brandon Bautista leads communications, builds the systems behind it, and stays close to creative work. Selected projects from MSU Anthropology and Michigan Virtual.">
-  <meta property="og:title" content="Brandon Bautista | Communications, Craft & Leadership">
-  <meta property="og:description" content="Communications leadership, hands-on craft, and stories built around people.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://brandonbautista.com/">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Brandon Bautista | Communications, Craft & Leadership">
-  <meta name="twitter:description" content="Communications leadership, hands-on craft, and stories built around people.">
-  <link rel="stylesheet" href="styles.css">
-
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#272B29;--ink-soft:#454b47;--evergreen:#3F6255;--evergreen-dark:#2f4c41;
+  --sage:#DFE8DE;--apricot:#D78B62;--apricot-dark:#884323;--cream:#F5F2EA;
+  --paper:#fffdfa;--line:#e3ded4;--muted:#555c57;--radius:8px;--max-w:1240px
+}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;font-size:16px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--apricot);outline-offset:3px}
+nav{position:sticky;top:0;z-index:100;background:rgba(245,242,234,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:0 max(32px,calc((100vw - var(--max-w))/2));display:flex;align-items:center;justify-content:space-between;min-height:72px}
+.nav-logo{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:700;color:var(--ink);text-decoration:none}
+.nav-links{display:flex;align-items:center;gap:clamp(16px,2.4vw,34px);list-style:none}
+.nav-links a{text-decoration:none;color:var(--muted);font-size:.875rem;font-weight:500;transition:color .2s}
+.nav-links a:hover{color:var(--evergreen)}
+.nav-cta{background:var(--evergreen)!important;color:#fff!important;padding:10px 17px!important;border-radius:var(--radius);font-weight:600!important}
+.nav-cta:hover{background:var(--evergreen-dark)!important}
+.hero-bg{background:linear-gradient(115deg,var(--cream) 0 64%,var(--sage) 64% 100%);position:relative;overflow:hidden}
+.hero{padding:clamp(60px,8vw,104px) 32px clamp(64px,8vw,100px);max-width:var(--max-w);margin:0 auto;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(310px,.85fr);gap:clamp(38px,7vw,96px);align-items:center}
+.hero-eyebrow,.section-eyebrow,.callout-label{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--evergreen);margin-bottom:16px}
+.hero-name{font-family:'Playfair Display',serif;font-size:clamp(3.3rem,7.2vw,6.6rem);font-weight:700;line-height:.98;letter-spacing:-.04em;color:var(--ink);margin-bottom:18px}
+.hero-name em{font-style:italic;color:var(--evergreen)}
+.hero-tagline{font-family:'Playfair Display',serif;font-size:clamp(1.15rem,2vw,1.45rem);font-weight:700;color:var(--ink-soft);margin-bottom:20px;line-height:1.4;max-width:620px}
+.hero-body{font-size:1rem;color:var(--muted);line-height:1.85;max-width:600px;margin-bottom:30px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn-primary,.btn-secondary{padding:12px 19px;border-radius:var(--radius);text-decoration:none;font-weight:600;font-size:.88rem;transition:background .2s,color .2s,border-color .2s,transform .15s;display:inline-block}
+.btn-primary{background:var(--evergreen);color:#fff;border:1px solid var(--evergreen)}
+.btn-primary:hover{background:var(--evergreen-dark);border-color:var(--evergreen-dark);transform:translateY(-1px)}
+.btn-secondary{background:transparent;color:var(--ink);border:1px solid #9ca59e}
+.btn-secondary:hover{border-color:var(--evergreen);color:var(--evergreen)}
+.hero-panel{display:flex;flex-direction:column;gap:0;padding:24px 26px;background:var(--evergreen);border-radius:var(--radius);box-shadow:0 16px 40px rgba(39,43,41,.11);color:#fff}
+.panel-label{font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#f0c3a9;margin-bottom:10px}
+.philosophy-card{background:transparent;border:0;border-top:1px solid rgba(255,255,255,.23);border-radius:0;padding:16px 0 15px;transition:transform .2s}
+.philosophy-card:hover{transform:translateX(3px)}
+.philosophy-card .icon{font-size:1.2rem;margin-bottom:6px;display:block}
+.philosophy-card strong{display:block;font-size:.9rem;font-weight:700;color:#fff;margin-bottom:4px}
+.philosophy-card p{font-size:.83rem;color:rgba(255,255,255,.82);line-height:1.6}
+.philosophy-callout{background:var(--ink);padding:clamp(58px,7vw,88px) 32px}
+.philosophy-callout-inner{max-width:var(--max-w);margin:0 auto;display:grid;grid-template-columns:minmax(220px,.7fr) 1.3fr;gap:clamp(38px,8vw,112px);align-items:start}
+.callout-label{color:var(--apricot);margin-bottom:14px}
+.callout-heading{font-family:'Playfair Display',serif;font-size:clamp(2rem,3.4vw,3rem);font-weight:700;color:var(--cream);line-height:1.15}
+.callout-heading em{font-style:italic;color:var(--apricot)}
+.callout-body{font-size:1rem;color:rgba(245,242,234,.82);line-height:1.85}
+.callout-body p{margin-bottom:16px}.callout-body p:last-child{margin-bottom:0}.callout-body strong{color:#fff;font-weight:600}
+.case-studies{max-width:var(--max-w);margin:0 auto;padding:clamp(66px,8vw,100px) 32px}
+.section-header{margin-bottom:30px}
+.section-eyebrow{color:var(--apricot-dark);margin-bottom:9px}
+.section-title{font-family:'Playfair Display',serif;font-size:clamp(2rem,4.1vw,3.3rem);font-weight:700;line-height:1.1;letter-spacing:-.025em;color:var(--ink)}
+.section-title em{font-style:italic;color:var(--evergreen)}
+.case-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px}
+.case-card{grid-column:span 4;display:flex;flex-direction:column;text-decoration:none;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .2s,border-color .2s,box-shadow .2s}
+.case-card:nth-child(-n+2){grid-column:span 6}
+.case-card:hover{transform:translateY(-3px);border-color:#b8c5b9;box-shadow:0 12px 28px rgba(39,43,41,.09)}
+.case-img-wrap{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--sage)}
+.case-card:nth-child(-n+2) .case-img-wrap{aspect-ratio:16/8}
+.case-img-wrap img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.case-card:hover .case-img-wrap img{transform:scale(1.025)}
+.case-study-label{position:absolute;top:13px;left:13px;background:var(--ink);color:#fff;padding:6px 10px;border-radius:var(--radius);font-size:.63rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.case-body{padding:20px 21px 21px;display:flex;flex-direction:column;flex:1}
+.case-tags{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}
+.tag{background:var(--sage);color:var(--evergreen-dark);padding:5px 9px;border-radius:var(--radius);font-size:.68rem;font-weight:600}
+.case-title{font-family:'Playfair Display',serif;font-size:1.2rem;line-height:1.25;color:var(--ink);margin-bottom:8px}
+.case-desc{font-size:.88rem;color:var(--muted);line-height:1.65;margin-bottom:19px}
+.case-cta{color:var(--apricot-dark);font-size:.84rem;font-weight:700;margin-top:auto}
+.skills-section{background:var(--sage);padding:clamp(64px,8vw,96px) 32px}
+.skills-inner{max-width:var(--max-w);margin:0 auto}
+.skills-grid{display:flex;flex-direction:column;gap:14px}
+.skills-row{display:grid;gap:14px}
+.skills-row--three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.skills-row--two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:calc(66.666% - 5px)}
+.skill-card{background:var(--paper);border:1px solid rgba(63,98,85,.16);border-radius:var(--radius);padding:21px 22px}
+.skill-icon{font-size:1.15rem;margin-bottom:8px;display:block}
+.skill-name{font-family:'Playfair Display',serif;font-size:1.08rem;font-weight:700;color:var(--ink);margin-bottom:10px}
+.skill-list{display:flex;flex-wrap:wrap;gap:6px;list-style:none}
+.skill-list li{font-size:.76rem;color:var(--muted);background:var(--cream);border-radius:var(--radius);padding:5px 8px}
+.testimonials{max-width:var(--max-w);margin:0 auto;padding:clamp(66px,8vw,96px) 32px}
+.testimonial-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.testimonial-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.testimonial-text{font-family:'Playfair Display',serif;font-size:1.03rem;line-height:1.7;color:var(--ink);margin-bottom:18px}
+.testimonial-person{display:flex;align-items:center;gap:12px}
+.testimonial-avatar{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.testimonial-name{font-weight:700;font-size:.84rem;color:var(--ink)}
+.testimonial-role{font-size:.75rem;color:var(--muted)}
+.contact-section{max-width:var(--max-w);margin:0 auto;padding:clamp(58px,7vw,84px) 32px;display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,80px);align-items:start}
+.contact-left h2{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.2vw,2.8rem);font-weight:700;color:var(--ink);line-height:1.2;margin-bottom:14px}
+.contact-left h2 em{font-style:italic;color:var(--evergreen)}
+.contact-left p{font-size:.95rem;color:var(--muted);line-height:1.75;margin-bottom:20px}
+.contact-alt{font-size:.85rem;color:#68706a}
+.contact-alt a{color:var(--evergreen);font-weight:700;text-decoration:none}.contact-alt a:hover{text-decoration:underline}
+#contact{background:var(--cream)!important;border-top:1px solid var(--line)!important}
+.contact-form{display:flex;flex-direction:column;gap:13px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.form-group{display:flex;flex-direction:column;gap:6px}
+.form-group label{font-size:.78rem;font-weight:700;color:var(--ink)}
+.form-group input,.form-group textarea,.form-group select{width:100%;font:inherit;font-size:.9rem;color:var(--ink);background:var(--paper);border:1px solid #c9c8bd;border-radius:var(--radius);padding:11px 12px}
+.form-group textarea{min-height:132px;resize:vertical}
+.form-submit{align-self:flex-start;background:var(--evergreen);border:0;border-radius:var(--radius);color:#fff;padding:12px 20px;font:inherit;font-weight:700;cursor:pointer}
+.form-submit:hover{background:var(--evergreen-dark)}
+.form-note{font-size:.75rem;color:#626962}
+.cta-footer{background:var(--evergreen-dark);color:#fff;padding:52px 32px;text-align:center}
+.cta-footer h2{font-family:'Playfair Display',serif;font-size:clamp(1.5rem,3vw,2.3rem);font-weight:700;line-height:1.2;margin-bottom:12px}
+.cta-footer h2 em{color:#f0b28d}.cta-footer p{color:rgba(255,255,255,.82);font-size:.92rem;margin:0 auto 22px;max-width:650px}
+.cta-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.btn-white,.btn-outline-white{border-radius:var(--radius);padding:11px 18px;text-decoration:none;font-size:.84rem;font-weight:700}
+.btn-white{background:var(--cream);color:var(--evergreen-dark)}.btn-outline-white{border:1px solid rgba(255,255,255,.55);color:#fff}
+footer{padding:22px 32px;background:var(--ink);color:rgba(245,242,234,.65);font-size:.76rem;text-align:center}
+.skip-link{position:absolute;left:-999px;top:auto}.skip-link:focus{left:12px;top:12px;z-index:500;background:#fff;color:var(--ink);padding:10px;border-radius:var(--radius)}
+@media(max-width:900px){
+ nav{padding:0 24px}.hero{grid-template-columns:1fr;gap:34px;max-width:720px}.hero-panel{max-width:none}
+ .hero-bg{background:linear-gradient(160deg,var(--cream) 0 58%,var(--sage) 58% 100%)}
+ .philosophy-callout-inner{grid-template-columns:1fr;gap:24px}
+ .case-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.case-card,.case-card:nth-child(-n+2){grid-column:span 1}.case-card:nth-child(-n+2) .case-img-wrap{aspect-ratio:16/10}
+ .skills-row--three,.skills-row--two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:none}
+ .testimonial-grid{grid-template-columns:1fr}
+}
+@media(max-width:620px){
+ body{font-size:15px}
+ nav{padding:0 18px;min-height:64px}.nav-links{gap:11px}.nav-links a{font-size:.75rem}.nav-links li:nth-child(2){display:none}
+ .hero{padding:54px 20px 60px;gap:28px}.hero-name{font-size:clamp(3.2rem,14vw,4.7rem)}.hero-panel{padding:20px}
+ .philosophy-callout{padding:54px 20px}
+ .case-studies{padding:60px 20px}.case-grid{grid-template-columns:1fr;gap:14px}.case-card,.case-card:nth-child(-n+2){grid-column:span 1}
+ .case-card:nth-child(-n+2) .case-img-wrap,.case-img-wrap{aspect-ratio:16/9}
+ .case-body{padding:17px}
+ .skills-section{padding:60px 20px}.skills-row--three,.skills-row--two{grid-template-columns:1fr}
+ .testimonials{padding:60px 20px}.testimonial-card{padding:20px}
+ .contact-section{grid-template-columns:1fr;padding:54px 20px;gap:28px}
+ .form-row{grid-template-columns:1fr}
+ .cta-footer{padding:44px 20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
 </head>
-<body class="home-page">
-<a class="skip-link" href="#main">Skip to content</a>
+<body>
 
 <!-- NAV -->
-<nav aria-label="Main navigation">
-  <a href="/" class="nav-logo">Brandon Bautista</a>
+<nav>
+  <a href="#" class="nav-logo">Brandon Bautista</a>
   <ul class="nav-links">
     <li><a href="#work">Work</a></li>
-    <li><a href="#skills">What I Do</a></li>
+    <li><a href="#skills">Skills</a></li>
     <li><a href="#reviews">Reviews</a></li>
-    <li><a href="#contact" class="nav-cta">Get in touch</a></li>
+    <li><a href="#contact" class="nav-cta">Let's Talk &rarr;</a></li>
   </ul>
 </nav>
 
-<main id="main">
 <!-- HERO -->
 <div class="hero-bg">
-<section class="hero" aria-labelledby="home-title">
+<section class="hero">
   <div class="hero-left">
-    <p class="hero-eyebrow">Communications Leader &middot; Working Creative</p>
-    <h1 class="hero-name" id="home-title">I lead the work.<br><em>I make it, too.</em></h1>
-    <p class="hero-tagline">Strategy, craft, and human connection.</p>
-    <p class="hero-body">I’m Brandon Bautista. I build communications that help people understand why an organization’s work matters, then stay close to the writing, design, and delivery that make the plan real. I spent 25 years at Michigan Virtual, moving into marketing for my final decade and eventually becoming Director of Marketing. Today, I’m the communications manager for Michigan State University’s Department of Anthropology.</p>
-    <div class="hero-actions"><a href="#work" class="btn-primary">Explore the work</a><a href="https://www.linkedin.com/in/brandonbautista/" class="btn-secondary">Connect on LinkedIn &rarr;</a><a href="resume/" class="btn-secondary">View résumé</a></div>
+    <p class="hero-eyebrow">Marketing Leader &middot; Storyteller &middot; Builder</p>
+    <h1 class="hero-name">Brandon<br><em>Bautista</em></h1>
+    <p class="hero-tagline">Growth, Goodwill &amp; Revenue Through Storytelling</p>
+    <p class="hero-body">
+      I believe great marketing isn&rsquo;t about outspending competitors &mdash; it&rsquo;s about out-connecting them.
+      For 10 years, I led marketing at a public-sector nonprofit competing against well-funded nationals,
+      with lean budgets, a small team, and ideas I had to build the case for carefully.
+      The ones worth building the case for usually worked.
+    </p>
+    <div class="hero-actions">
+      <a href="Bautista_Resume.pdf" class="btn-primary">Download Resume</a>
+      <a href="https://linkedin.com/in/brandonbautista" class="btn-secondary">Connect on LinkedIn &rarr;</a>
+    </div>
   </div>
+
   <div class="hero-panel">
-    <p class="panel-label">The through-line</p>
-    <div class="philosophy-card"><strong>Lead with clarity</strong><p>Set a direction, build the systems, and help a team carry the work forward.</p></div>
-    <div class="philosophy-card"><strong>Keep making</strong><p>Write, design, produce, and solve the details that turn a strategy into something useful.</p></div>
-    <div class="philosophy-card"><strong>Start with people</strong><p>Listen closely to sources, colleagues, and audiences. Specificity earns trust.</p></div>
-    <a class="panel-link" href="projects/msu/">See my current role at MSU Anthropology &rarr;</a>
+    <p class="panel-label">My Approach</p>
+    <div class="philosophy-card">
+      <span class="icon">🤝</span>
+      <strong>Trust before pipeline</strong>
+      <p>I build the relationship first. Audiences that trust you convert more and stay longer.</p>
+    </div>
+    <div class="philosophy-card">
+      <span class="icon">📖</span>
+      <strong>Story as strategy</strong>
+      <p>Every campaign starts with a human truth. Data tells me if it worked. Story tells me why it matters.</p>
+    </div>
+    <div class="philosophy-card">
+      <span class="icon">🔧</span>
+      <strong>Full-stack execution</strong>
+      <p>I can write the brief, shoot the video, build the HubSpot flow, and read the report &mdash; and I have.</p>
+    </div>
+    <div class="philosophy-card">
+      <span class="icon">🌱</span>
+      <strong>Lean as a feature</strong>
+      <p>Ten years in a resource-constrained org taught me to treat budget limits as creative constraints.</p>
+    </div>
   </div>
 </section>
 </div>
 
 <!-- PHILOSOPHY CALLOUT -->
-<section class="philosophy-callout" id="about"><div class="philosophy-callout-inner"><div class="callout-left"><p class="callout-label">The work today</p><h2 class="callout-heading">The same instincts.<br><em>A new setting.</em></h2></div><div class="callout-body"><p>I never stopped being a maker, even while leading a marketing team. At MSU Anthropology, I’m drawing on that leadership experience in a one-person communications role.</p><p>The scope spans stories, newsletters, websites, events, and the operating systems behind them. The most interesting part is still the human part: helping people and their work come through clearly.</p></div></div></section>
+<section class="philosophy-callout">
+  <div class="philosophy-callout-inner">
+    <div class="callout-left">
+      <p class="callout-label">Who I Am</p>
+      <h2 class="callout-heading">Putting<br><em>people</em> first.</h2>
+    </div>
+    <div class="callout-body">
+      <p>Marketing is a people business dressed up in data.</p>
+      <p>For 10 years I built campaigns for a public-sector nonprofit — the kind of org where you earn attention rather than buy it, and where the relationship with your audience matters more than any single conversion. That context shaped everything about how I work. I lead with curiosity about the person on the other end. I try to make colleagues feel heard before I push for a decision. I believe the best creative work comes out of <strong>environments where people feel safe enough to say the weird idea out loud.</strong></p>
+      <p>The strategies, the systems, the numbers are real and I'm proud of them. But the thing I care most about is leaving people better than I found them. Audiences, teammates, organizations.</p>
+    </div>
+  </div>
+</section>
 
 <!-- FEATURED PROJECTS -->
 <section class="case-studies" id="work">
   <div class="section-header">
     <p class="section-eyebrow">Featured Work</p>
-    <h2 class="section-title">Leadership and craft <em>in practice</em></h2>
+    <h2 class="section-title">Campaigns that moved people <em>and numbers</em></h2>
   </div>
   <div class="case-grid">
 
 
-    <a href="projects/msu/" class="case-card">
-      <div class="case-img-wrap">
-        <div class="type-art type-art-msu" aria-hidden="true">ANTHROPOLOGY<br><small>Stories · Systems · People</small></div>
-        <span class="case-study-label">Current Role</span>
-      </div>
-      <div class="case-body">
-        <div class="case-tags">
-          <span class="tag">Higher Ed</span><span class="tag">Content Strategy</span><span class="tag">Newsletter</span>
-        </div>
-        <h3 class="case-title">Communications at MSU Anthropology</h3>
-        <p class="case-desc">A solo role spanning storytelling, a monthly newsletter, web stewardship, and the systems that help the work hold together.</p>
-        <span class="case-cta">View featured project</span>
-      </div>
-    </a>
-
     <a href="projects/ai/" class="case-card">
       <div class="case-img-wrap">
-        <div class="type-art type-art-ai" aria-hidden="true">AI<br><small>Strategy into practice</small></div>
+        <img src="https://images.unsplash.com/photo-1674027444636-ce7379d51252?q=80&w=800&auto=format&fit=crop" alt="AI Strategist Consulting">
         <span class="case-study-label">Featured Project</span>
       </div>
       <div class="case-body">
@@ -90,14 +231,14 @@
           <span class="tag">Product Launch</span><span class="tag">Inbound</span><span class="tag">Revenue</span>
         </div>
         <h3 class="case-title">AI Strategist Consulting: Zero to $500K in Under 2 Years</h3>
-        <p class="case-desc">Built the full growth engine, sales funnel, inbound content, and social amplification, for a brand-new consulting product line.</p>
+        <p class="case-desc">Built the full growth engine &mdash; sales funnel, inbound content, and social amplification &mdash; for a brand-new consulting product line.</p>
         <span class="case-cta">View featured project</span>
       </div>
     </a>
 
     <a href="projects/creative/" class="case-card">
       <div class="case-img-wrap">
-        <img src="projects/creative/assets/pillars.png" alt="Cover of the Leading Innovation guidebook" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop" alt="Creative: Video, Design, and Visual Communications">
         <span class="case-study-label">Featured Project</span>
       </div>
       <div class="case-body">
@@ -105,14 +246,14 @@
           <span class="tag">Video Production</span><span class="tag">Design</span><span class="tag">Social Media</span>
         </div>
         <h3 class="case-title">Creative: Video, Design, and Visual Communications</h3>
-        <p class="case-desc">Hands-on creative work from my years in Michigan Virtual’s marketing department, alongside growing leadership responsibilities: videos, guidebooks, social graphics, infographics, and web content produced personally.</p>
+        <p class="case-desc">A decade of hands-on creative work alongside team leadership &mdash; videos, guidebooks, social graphics, infographics, and web content produced personally.</p>
         <span class="case-cta">View featured project</span>
       </div>
     </a>
 
     <a href="projects/clearlist/" class="case-card">
       <div class="case-img-wrap">
-        <div class="type-art type-art-clear" aria-hidden="true">Clear the List</div>
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=800&auto=format&fit=crop" alt="Clear the List">
         <span class="case-study-label">Featured Project</span>
       </div>
       <div class="case-body">
@@ -127,7 +268,7 @@
 
     <a href="projects/bright/" class="case-card">
       <div class="case-img-wrap">
-        <img src="images/bright.jpg" alt="BRIGHT podcast artwork" loading="lazy">
+        <img src="https://images.unsplash.com/photo-1471107340929-a87cd0f5b5f3?q=80&w=800&auto=format&fit=crop" alt="BRIGHT Podcast">
         <span class="case-study-label">Featured Project</span>
       </div>
       <div class="case-body">
@@ -135,14 +276,14 @@
           <span class="tag">Award-Winning</span><span class="tag">Podcast</span><span class="tag">Content</span>
         </div>
         <h3 class="case-title">BRIGHT: Stories of Hope &amp; Innovation</h3>
-        <p class="case-desc">Award-winning podcast with 217K+ listens/views. Built for goodwill, not pitches, and it earned Michigan Virtual durable trust across the K-12 community.</p>
+        <p class="case-desc">Award-winning podcast with 217K+ listens/views. Built for goodwill, not pitches &mdash; and it earned Michigan Virtual durable trust across the K-12 community.</p>
         <span class="case-cta">View featured project</span>
       </div>
     </a>
 
     <a href="projects/michigancares/" class="case-card">
       <div class="case-img-wrap">
-        <div class="type-art type-art-cares" aria-hidden="true">Michigan Cares</div>
+        <img src="https://images.unsplash.com/photo-1526958097901-5e6d742d3371?q=80&w=800&auto=format&fit=crop" alt="Michigan Cares">
         <span class="case-study-label">Featured Project</span>
       </div>
       <div class="case-body">
@@ -157,7 +298,7 @@
 
     <a href="projects/enrollment/" class="case-card">
       <div class="case-img-wrap">
-        <div class="type-art type-art-enrollment" aria-hidden="true">Enrollment</div>
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=800&auto=format&fit=crop" alt="Enrollment Campaigns">
         <span class="case-study-label">Featured Project</span>
       </div>
       <div class="case-body">
@@ -172,7 +313,7 @@
 
     <a href="projects/brand/" class="case-card">
       <div class="case-img-wrap">
-        <div class="type-art type-art-brand" aria-hidden="true">Brand</div>
+        <img src="https://images.unsplash.com/photo-1548094990-c16ca90f1f0d?q=80&w=800&auto=format&fit=crop" alt="Brand Standards">
         <span class="case-study-label">Featured Project</span>
       </div>
       <div class="case-body">
@@ -180,14 +321,14 @@
           <span class="tag">Rebrand</span><span class="tag">Brand Strategy</span><span class="tag">Voice</span>
         </div>
         <h3 class="case-title">Michigan Virtual Brand Standards</h3>
-        <p class="case-desc">Led a full organizational rebrand, new brand guide, voice, visual system, and statewide rollout, unifying a 25-year-old nonprofit for a new era.</p>
+        <p class="case-desc">Led a full organizational rebrand &mdash; new brand guide, voice, visual system, and statewide rollout &mdash; unifying a 25-year-old nonprofit for a new era.</p>
         <span class="case-cta">View featured project</span>
       </div>
     </a>
 
     <a href="projects/hubspot/" class="case-card">
       <div class="case-img-wrap">
-        <div class="type-art type-art-hubspot" aria-hidden="true">HubSpot</div>
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop" alt="HubSpot CRM">
         <span class="case-study-label">Featured Project</span>
       </div>
       <div class="case-body">
@@ -208,7 +349,7 @@
   <div class="skills-inner">
     <div class="section-header">
       <p class="section-eyebrow">What I Do</p>
-      <h2 class="section-title">What I bring <em>to the work</em></h2>
+      <h2 class="section-title">A full-stack marketing <em>toolkit</em></h2>
     </div>
     <div class="skills-grid">
       <div class="skills-row skills-row--three">
@@ -267,7 +408,7 @@
         In addition to being an incredible supervisor, Brandon is one of the kindest people I&rsquo;ve ever met. He approaches every situation with empathic listening, creative problem-solving, light-hearted humor, and deep integrity. He has served as a cornerstone of our company&rsquo;s culture with personal, humanizing relationships extending across departments that consistently break down siloed ways of thinking. In addition to this, he is a masterful marketing professional with attention to detail, quality output, and creative flair. I could go on and on, but suffice it to say: Brandon is the real deal, and I&rsquo;m beyond grateful to have had the opportunity to learn from him personally and professionally during my tenure at Michigan Virtual. Thank you, Brandon! 🙏
       </p>
       <div class="testimonial-person">
-        <img src="images/nikki.jpeg" alt="Nikki Herta" class="testimonial-avatar" loading="lazy">
+        <img src="images/nikki.jpeg" alt="Nikki Herta" class="testimonial-avatar">
         <div>
           <div class="testimonial-name">Nikki Herta</div>
           <div class="testimonial-role">Writer / Editor / Marketing Professional &middot; Reported to Brandon directly</div>
@@ -280,7 +421,7 @@
         Brandon is an incredible asset to any organization. I had the privilege of working alongside him for many years and consistently valued his ability to collaborate across departments, listen thoughtfully before offering solutions, and approach challenges with creativity and purpose. His strong follow-through, clear communication, and genuine leadership set him apart. Although we were not in the same department, Brandon was always someone I appreciated working with because of his friendly demeanor and the care and intention he brought to every project.
       </p>
       <div class="testimonial-person">
-        <img src="images/melissa.jpeg" alt="Melissa Graeser" class="testimonial-avatar" loading="lazy">
+        <img src="images/melissa.jpeg" alt="Melissa Graeser" class="testimonial-avatar">
         <div>
           <div class="testimonial-name">Melissa Graeser</div>
           <div class="testimonial-role">Research &amp; Innovation Manager &middot; Senior colleague</div>
@@ -298,7 +439,7 @@
       <p class="section-eyebrow">Get In Touch</p>
       <h2>Let's start a <em>conversation</em></h2>
       <p>Whether you're hiring, exploring a collaboration, or just want to talk through a marketing problem — I'd love to hear from you.</p>
-      <p class="contact-alt">Prefer LinkedIn? <a href="https://www.linkedin.com/in/brandonbautista/" target="_blank">Find me there &rarr;</a></p>
+      <p class="contact-alt">Prefer LinkedIn? <a href="https://linkedin.com/in/brandonbautista" target="_blank">Find me there &rarr;</a></p>
     </div>
     <form class="contact-form" action="https://formspree.io/f/xgodwnoz" method="POST">
       <input type="hidden" name="_next" value="https://brandonbautista.com/?sent=true">
@@ -346,19 +487,18 @@
 
 <!-- CTA FOOTER -->
 <section class="cta-footer">
-  <h2><em>Leading with people.</em> Staying close to the work.</h2>
-  <p>Interested in communications leadership, creative work, or a conversation about what comes next?</p>
+  <h2><em>Putting people first.</em> Backed by a decade of results.</h2>
+  <p>Available for full-time roles and select freelance engagements in marketing strategy, content, and brand.</p>
   <div class="cta-actions">
-    <a href="https://www.linkedin.com/in/brandonbautista/" class="btn-white">Connect on LinkedIn</a>
-    <a href="#work" class="btn-outline-white">Explore the work</a>
+    <a href="https://linkedin.com/in/brandonbautista" class="btn-white">Connect on LinkedIn</a>
+    <a href="Bautista_Resume.pdf" class="btn-outline-white">Download Resume</a>
   </div>
 </section>
 
-</main>
 <!-- FOOTER -->
 <footer>
   <p>&copy; 2026 Brandon Bautista</p>
-  <a href="https://www.linkedin.com/in/brandonbautista/">Connect on LinkedIn</a>
+  <a href="Bautista_Resume.pdf">Download Resume</a>
 </footer>
 
 </body>
