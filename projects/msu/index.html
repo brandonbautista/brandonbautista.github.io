@@ -39,7 +39,13 @@ body.msu-page{
 .msu-page .msu-hero h1 em{font-style:italic;color:var(--evergreen)}
 .msu-page .msu-hero p:not(.section-label){max-width:690px;font-size:1.08rem;line-height:1.8;color:var(--ink-soft)}
 .msu-page .msu-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
-.msu-page .msu-tags span{background:var(--paper);border:1px solid rgba(63,98,85,.22);border-radius:8px;padding:7px 11px;color:var(--evergreen-dark);font-size:.75rem;font-weight:700}
+.msu-page .msu-tags span,.msu-page .msu-tags a{background:var(--paper);border:1px solid rgba(63,98,85,.22);border-radius:8px;padding:7px 11px;color:var(--evergreen-dark);font-size:.75rem;font-weight:700;text-decoration:none}
+.msu-page .msu-tags a:hover{border-color:var(--evergreen);background:var(--sage)}
+.msu-page .msu-hero-stats{grid-template-columns:repeat(4,minmax(0,1fr));margin:28px 0 0;transform:none;box-shadow:0 12px 28px rgba(39,43,41,.1)}
+.msu-page .msu-hero-stats .glance-item{padding:19px 13px}
+.msu-page .msu-hero-stats .glance-label{text-transform:none;letter-spacing:0;line-height:1.45;font-size:.72rem}
+@media(max-width:800px){.msu-page .msu-hero-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.msu-page .msu-hero-stats{grid-template-columns:1fr 1fr;margin-top:22px}.msu-page .msu-hero-stats .glance-item{padding:14px 9px}.msu-page .msu-hero-stats .glance-label{font-size:.67rem}}
 .msu-page .case-body{max-width:1040px;margin:0 auto;padding:0 32px}
 .msu-page .glance{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--evergreen-dark);border:1px solid var(--evergreen-dark);border-radius:8px;margin:0 0 20px;overflow:hidden;transform:translateY(-24px);box-shadow:0 12px 28px rgba(39,43,41,.1)}
 .msu-page .glance-item{background:var(--evergreen);padding:22px 20px;text-align:center}
@@ -215,6 +221,9 @@ body.msu-page{
 .msu-page .featured-story-impact{height:100%;min-height:132px;border-left:1px solid rgba(63,98,85,.28);padding:10px 0 10px 24px;display:flex;flex-direction:column;justify-content:center}
 .msu-page .featured-story-impact strong{font:700 clamp(2rem,3.4vw,2.8rem)/1 'Playfair Display',serif;color:var(--evergreen-dark);letter-spacing:-.03em}
 .msu-page .featured-story-impact span{display:block;margin-top:9px;font-size:.78rem;line-height:1.55;color:var(--ink-soft);max-width:190px}
+.msu-page .story-impact{margin:18px 0 4px;padding:13px 0 13px 16px;border-left:3px solid var(--apricot);display:flex;flex-direction:column;gap:5px}
+.msu-page .story-impact strong{font:700 1rem/1.4 'DM Sans',sans-serif;color:var(--evergreen-dark)}
+.msu-page .story-impact span{font-size:.78rem;line-height:1.5;color:var(--muted)}
 @media(max-width:620px){.msu-page .work-sample--featured{grid-column:auto;grid-template-columns:1fr;gap:17px}.msu-page .featured-story-impact{min-height:0;border-left:0;border-top:1px solid rgba(63,98,85,.28);padding:16px 0 0}.msu-page .featured-story-impact span{max-width:none}}
 
 </style>
@@ -238,60 +247,43 @@ body.msu-page{
 <main id="main">
   <header class="msu-hero">
     <div class="msu-hero-inner">
-      <p class="section-label">Current role · Michigan State University</p>
+      <p class="section-label">CURRENT ROLE · COMMUNICATIONS MANAGER · SINCE JUNE 2026</p>
       <h1>Communications at <em>MSU Anthropology</em></h1>
-      <p>My first six months have been about giving the department’s communications more shape: a documented path from story idea to publication, a monthly newsletter built around Field Voices, and a bold, pared-down visual approach for social and course promotion. I do the writing and design directly, alongside faculty and students who bring the subject expertise.</p>
-      <div class="msu-tags"><span>Editorial process</span><span>Visual storytelling</span><span>Web</span><span>Events</span></div>
+      <p>I run communications for the MSU Department of Anthropology as a one-person office covering editorial, design, social media, the website, accessibility, and building signage. I write and design the work directly. Faculty and students bring the subject expertise and review anything that touches their research.</p>
+      <div class="msu-tags"><a href="#process">Editorial process</a><a href="#visual-approach">Visual storytelling</a><a href="#website">Web</a><a href="#wider-role">Events</a></div>
+      <div class="glance msu-hero-stats" aria-label="Six-month results">
+        <div class="glance-item"><div class="glance-value">12</div><div class="glance-label">Stories published in six months</div></div>
+        <div class="glance-item"><div class="glance-value">1,600+</div><div class="glance-label">Newsletter recipients in December, up from about 250 at relaunch</div></div>
+        <div class="glance-item"><div class="glance-value">3 of 6</div><div class="glance-label">Social channels past their annual growth goal in six months</div></div>
+        <div class="glance-item"><div class="glance-value">2</div><div class="glance-label">New channels launched: YouTube and TikTok</div></div>
+      </div>
     </div>
   </header>
 
   <div class="case-body">
-    <section class="prose-section visual-section">
-      <p class="section-label">Visual approach</p>
-      <h2 class="section-title">A clear idea, made visible</h2>
-      <p>For social and course promotion, I developed a bold, minimal style built around scale, contrast, and direct language. Colleagues in the college began using similar typography in their own course promotions.</p>
-      <div class="visual-feature-grid">
-        <div class="social-art-gallery">
-        <figure class="social-art-card">
-          <iframe src="https://www.instagram.com/p/Dd1kKNMF4q1/embed/" title="MSU Anthropology graphic asking whether bias in skeletal collections skews forensic science" loading="lazy"></iframe>
-          <figcaption><a href="https://www.instagram.com/msuanthropology/p/Dd1kKNMF4q1/" target="_blank" rel="noopener noreferrer">Does bias in skeletal collections skew forensic science? ↗</a></figcaption>
-        </figure>
-        <figure class="social-art-card">
-          <iframe src="https://www.instagram.com/p/DdJyqN2j8Ie/embed/" title="MSU Anthropology graphic about understanding technology and people" loading="lazy"></iframe>
-          <figcaption><a href="https://www.instagram.com/msuanthropology/p/DdJyqN2j8Ie/" target="_blank" rel="noopener noreferrer">Understanding technology and people ↗</a></figcaption>
-        </figure>
-        <figure class="social-art-card">
-          <iframe src="https://www.instagram.com/p/DcwLfu2lCoA/embed/" title="MSU Anthropology faculty responses to the question Why anthropology" loading="lazy"></iframe>
-          <figcaption><a href="https://www.instagram.com/msuanthropology/p/DcwLfu2lCoA/" target="_blank" rel="noopener noreferrer">Why anthropology? ↗</a></figcaption>
-        </figure>
-        <figure class="social-art-card">
-          <iframe src="https://www.instagram.com/p/DeewGmzF8lk/embed/" title="MSU Anthropology open house promotional graphic" loading="lazy"></iframe>
-          <figcaption><a href="https://www.instagram.com/msuanthropology/p/DeewGmzF8lk/" target="_blank" rel="noopener noreferrer">Department open houses ↗</a></figcaption>
-        </figure>
-        <figure class="social-art-card">
-          <iframe src="https://www.instagram.com/p/Dej4urpl67C/embed/" title="MSU Anthropology graphic promoting a Tribal panel on repatriation and a documentary screening" loading="lazy"></iframe>
-          <figcaption><a href="https://www.instagram.com/msuanthropology/p/Dej4urpl67C/" target="_blank" rel="noopener noreferrer">Bring Them Home event graphic ↗</a></figcaption>
-        </figure>
-      </div>
-      </div>
+    <section class="prose-section">
+      <p class="section-label">The starting point</p>
+      <h2 class="section-title">Where the work began</h2>
+      <p>When I started in June 2026, the position had been vacant since late 2025. Account access had to be recovered, there was no documented path from story idea to publication, the newsletter had grown beyond its original student-spotlight format, and the department had no presence on YouTube or TikTok. The first priority was building the foundation that everything else on this page runs on.</p>
     </section>
 
-    <section class="prose-section">
+
+    <section class="prose-section" id="process">
       <p class="section-label">The process behind the work</p>
-      <h2 class="section-title">From story idea to publication</h2>
-      <p>There wasn’t a shared, documented route for moving a story from idea to publication. I put one in place, connecting intake, interviews, fact-checking, approvals, and distribution. It gives sources and faculty a clear role in review while I coordinate the work, shape the editorial framing, and prepare each piece for its audience.</p>
+      <h2 class="section-title">Built for research that involves people, places, and communities</h2>
+      <p>Anthropology stories often involve human subjects, human remains, descendant communities, and partners at other institutions. I built a documented editorial process that accounts for that from the first conversation, so faculty and sources know what to expect and nothing reaches publication without the right review.</p>
       <div class="process-grid" aria-label="Editorial process">
-        <div class="process-step"><span>01</span><h3>Find the story</h3><p>Listen for leads and decide who the story is for.</p></div>
-        <div class="process-step"><span>02</span><h3>Report it</h3><p>Interview sources and build the story around their expertise.</p></div>
-        <div class="process-step"><span>03</span><h3>Review together</h3><p>Fact-check details with faculty and coordinate approvals.</p></div>
-        <div class="process-step"><span>04</span><h3>Publish and adapt</h3><p>Prepare the story for the website, newsletter, and social channels.</p></div>
+        <div class="process-step"><span>01</span><h3>Intake with care</h3><p>Every story starts with a checklist covering consent for human subjects and student images, internal sign-off for stories involving human remains, and attribution for work shared with other institutions.</p></div>
+        <div class="process-step"><span>02</span><h3>Report it</h3><p>Interview sources and build the story around their expertise and their own words.</p></div>
+        <div class="process-step"><span>03</span><h3>Faculty review</h3><p>Every story with research content is fact-checked by the faculty involved before it is published.</p></div>
+        <div class="process-step"><span>04</span><h3>Publish and adapt</h3><p>Prepare each piece for the website, newsletter, and social channels, written for how people read on each.</p></div>
       </div>
     </section>
 
     <section class="prose-section">
       <p class="section-label">Stories and newsletter</p>
       <h2 class="section-title">A steady rhythm, with room for the people behind the research</h2>
-      <p>I published 12 stories in my first six months, including three each in September, October, and November. One food-systems story drew 385 likes and 56 shares on Instagram in its first week. Sources and faculty bring the expertise; I shape the department story and coordinate its publication.</p>
+      <p>I published 12 stories in my first six months, including three each in September, October, and November. Sources and faculty bring the expertise; I shape the department story and coordinate its publication.</p>
       <div class="work-sample-grid">
         <article class="work-sample work-sample--featured">
           <div class="featured-story-copy">
@@ -302,24 +294,33 @@ body.msu-page{
           </div>
           <div class="featured-story-impact" aria-label="More than 18,000 views on the Facebook post linking to this article">
             <strong>18,000+</strong>
-            <span>views on the Facebook post linking to this article</span>
+            <span>views on the Facebook post, as the department community shared the tribute widely</span>
           </div>
         </article>
         <article class="work-sample">
           <p class="work-sample-kicker">Story sample · October 2026</p>
           <h3>Anishinaabe mothers and grandmothers show how food systems support family well-being</h3>
           <p>A department story about a collaborative research partnership and the role of food in family well-being.</p>
+          <div class="story-impact" aria-label="385 likes and 56 shares on Instagram in its first week"><strong>385 likes, 56 shares</strong><span>on Instagram in its first week</span></div>
           <a class="sample-link" href="https://anthropology.msu.edu/2026/10/26/anishinaabe-mothers-and-grandmothers-show-how-food-systems-support-family-well-being/" target="_blank" rel="noopener noreferrer"><span>Published by MSU Anthropology</span><strong>Read the story</strong><span>Opens in a new tab ↗</span></a>
         </article>
         <article class="work-sample">
           <p class="work-sample-kicker">Newsletter · Relaunched October 2026</p>
           <h3>Field Voices became the lead feature in a monthly department newsletter</h3>
-          <p>I proposed expanding the existing student spotlight into a monthly newsletter with department stories, courses, and events. I set the issue structure and production workflow, directed and reviewed the custom HTML template, and manage publication in Campaign Monitor.</p>
-          <p class="evidence-note">The October and November issues each exceeded 44% opens, against a 28.5% education newsletter benchmark.</p>
+          <p>I proposed expanding the existing Field Voices student spotlight into a monthly department newsletter with stories, courses, and events. The Faculty Advisory Committee endorsed the plan unanimously. I set the issue structure and production workflow, directed and reviewed the custom HTML template, and manage publication in Campaign Monitor.</p>
+          <p>The October and November issues each exceeded 44% opens and 10% clicks, against a 28.5% education newsletter open-rate benchmark. In December, the newsletter expanded to include alumni, reaching more than 1,600 recipients, and opened at 28.4%, in line with the benchmark across more than six times the audience.</p>
           <a class="sample-link" href="https://createsend.com/t/y-34694951E929F2B72540EF23F30FEDED" target="_blank" rel="noopener noreferrer"><span>Public work sample</span><strong>Read the first newsletter issue</strong><span>Opens in a new tab ↗</span></a>
         </article>
       </div>
     </section>
+
+    <!-- TESTIMONIAL: uncomment when an approved quote is ready -->
+    <!--
+    <section class="testimonial-card" aria-label="Colleague testimonial">
+      <blockquote><p>QUOTE GOES HERE</p></blockquote>
+      <p class="testimonial-attribution">NAME, TITLE, MSU Department of Anthropology</p>
+    </section>
+    -->
 
     <section class="prose-section audience-growth">
       <p class="section-label">Social media · June 22–December 1, 2026</p>
@@ -343,7 +344,7 @@ body.msu-page{
       <p class="evidence-note">This snapshot covers six established channels. I also created YouTube and TikTok for livestreams, longer-form video, and student outreach; both are still in an early stage.</p>
     </section>
 
-    <section class="prose-section">
+    <section class="prose-section" id="website">
       <p class="section-label">Website and access</p>
       <h2 class="section-title">Making the department’s work easier to find</h2>
       <p>I improved the article template for phone screens and rebuilt search results and the news feed to show a headline, thumbnail, and short excerpt. I also built or refreshed pages for Field Voices, the newsletter, graduate students, Archaeology Now, and the department’s social accounts.</p>
@@ -356,12 +357,42 @@ body.msu-page{
         <div class="web-progress-note">
           <p class="work-sample-kicker">Also underway</p>
           <h3>Accessibility improvements</h3>
-          <p>I identified shared-template fixes and am coordinating work toward MSU’s April 2027 WCAG 2.2 AA deadline.</p>
+          <p>I identified fixes in shared templates that resolve issues across many pages at once, and I'm coordinating the department's work toward MSU's April 2027 WCAG 2.2 AA deadline.</p>
         </div>
       </div>
     </section>
 
-    <section class="prose-section">
+    <section class="prose-section visual-section" id="visual-approach">
+      <p class="section-label">Visual approach</p>
+      <h2 class="section-title">A clear idea, made visible</h2>
+      <p>For social and course promotion, I developed a bold, minimal style built around scale, contrast, and direct language.</p>
+      <div class="visual-feature-grid">
+        <div class="social-art-gallery">
+        <figure class="social-art-card">
+          <iframe src="https://www.instagram.com/p/Dd1kKNMF4q1/embed/" title="Instagram post: Does bias in skeletal collections skew forensic science?" loading="lazy"></iframe>
+          <figcaption><a href="https://www.instagram.com/msuanthropology/p/Dd1kKNMF4q1/" target="_blank" rel="noopener noreferrer">Does bias in skeletal collections skew forensic science? ↗</a></figcaption>
+        </figure>
+        <figure class="social-art-card">
+          <iframe src="https://www.instagram.com/p/DdJyqN2j8Ie/embed/" title="Instagram post: Understanding technology and people" loading="lazy"></iframe>
+          <figcaption><a href="https://www.instagram.com/msuanthropology/p/DdJyqN2j8Ie/" target="_blank" rel="noopener noreferrer">Understanding technology and people ↗</a></figcaption>
+        </figure>
+        <figure class="social-art-card">
+          <iframe src="https://www.instagram.com/p/DcwLfu2lCoA/embed/" title="Instagram post: Why anthropology?" loading="lazy"></iframe>
+          <figcaption><a href="https://www.instagram.com/msuanthropology/p/DcwLfu2lCoA/" target="_blank" rel="noopener noreferrer">Why anthropology? ↗</a></figcaption>
+        </figure>
+        <figure class="social-art-card">
+          <iframe src="https://www.instagram.com/p/DeewGmzF8lk/embed/" title="Instagram post: Department open houses" loading="lazy"></iframe>
+          <figcaption><a href="https://www.instagram.com/msuanthropology/p/DeewGmzF8lk/" target="_blank" rel="noopener noreferrer">Department open houses ↗</a></figcaption>
+        </figure>
+        <figure class="social-art-card">
+          <iframe src="https://www.instagram.com/p/Dej4urpl67C/embed/" title="Instagram post: Bring Them Home event graphic" loading="lazy"></iframe>
+          <figcaption><a href="https://www.instagram.com/msuanthropology/p/Dej4urpl67C/" target="_blank" rel="noopener noreferrer">Bring Them Home event graphic ↗</a></figcaption>
+        </figure>
+      </div>
+      </div>
+    </section>
+
+    <section class="prose-section" id="wider-role">
       <p class="section-label">The wider role</p>
       <h2 class="section-title">Communications across the department</h2>
       <p>The work also includes promoting events, supporting courses, shaping department messaging, and helping the physical spaces communicate a consistent identity.</p>
@@ -388,5 +419,6 @@ body.msu-page{
   <a href="/">Back to home</a>
 </footer>
 
+  <script async src="https://www.instagram.com/embed.js"></script>
 </body>
 </html>
